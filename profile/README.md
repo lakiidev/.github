@@ -9,7 +9,7 @@ I build distributed backend systems — event-driven architecture, reliable asyn
 ### What I'm working on
  
 - **[PayFlow](https://github.com/Payflow-Organization)** — Kafka-backed distributed payment ledger · hexagonal DDD · CQRS · outbox pattern · TimescaleDB · SERIALIZABLE isolation · W3C traceparent propagation across async boundaries
-- **[BroadcastMail](https://github.com/broadcastmail)** — Broadcast email platform for Supabase apps · modular monolith · at-least-once delivery with `FOR UPDATE SKIP LOCKED`
+- **[Batchbeam](https://github.com/batchbeam)** — Broadcast email platform for Supabase apps · modular monolith · at-least-once delivery with `FOR UPDATE SKIP LOCKED`
 - **[Raisepine](https://raisepine.com)** — AI salary negotiation SaaS · Claude API · Stripe · Upstash Redis rate limiting · Cloudflare WAF
 ---
  
